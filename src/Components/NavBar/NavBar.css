@@ -1,0 +1,135 @@
+
+.navbar {
+  height: 84px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--border-color);
+  background: var(--navbar-bg);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  /* Glassmorphism */
+  background: linear-gradient(
+    to bottom,
+    rgba(11, 11, 14, 0.95) 0%,
+    rgba(11, 11, 14, 0.75) 45%,
+    rgba(11, 11, 14, 0.35) 75%,
+    rgba(11, 11, 14, 0) 100%
+  );
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+}
+
+.logo {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: var(--text-color);
+  font-size: 27px;
+  font-weight: 800;
+  letter-spacing: -2px;
+}
+
+.logo small {
+  font-size: 7px;
+  letter-spacing: 3px;
+  color: var(--muted-color);
+  text-align: center;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: var(--muted-color);
+  text-decoration: none;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--text-color);
+}
+
+.nav-links a.active {
+  border-bottom: 2px solid #a78bfa;
+  padding-bottom: 8px;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.theme-toggle,
+.menu-toggle {
+  border: 1px solid var(--border-color);
+  background: var(--card-bg);
+  color: var(--text-color);
+  cursor: pointer;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 19px;
+  transition: 0.3s;
+}
+
+.theme-toggle:hover,
+.menu-toggle:hover {
+  border-color: #a78bfa;
+  color: #a78bfa;
+}
+
+.menu-toggle {
+  display: none;
+}
+
+@media (max-width: 950px) {
+  .navbar {
+    padding: 0 5%;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+  position: absolute;
+  top: 84px;
+  left: 0;
+  right: 0;
+  display: none;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0;
+  padding: 15px 5%;
+
+  /* Glassmorphism */
+  background: rgba(11, 11, 14, 0.95) 0%;
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+  .nav-links.menu-open {
+    display: flex;
+  }
+
+  .nav-links a {
+    padding: 15px 0;
+  }
+
+  .nav-links a.active {
+    border-bottom: none;
+    color: #a78bfa;
+  }
+}

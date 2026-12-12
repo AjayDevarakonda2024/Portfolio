@@ -1,0 +1,396 @@
+
+.portfolio-sections {
+  max-width: 1220px;
+  margin: auto;
+  padding: 40px 30px 100px;
+}
+
+.portfolio-section {
+    opacity: 0;
+    transform: translateY(35px);
+    transition:
+    opacity 0.8s ease,
+    transform 0.8s ease;
+    padding: 100px 0 50px;
+    scroll-margin-top: 85px;
+}
+
+.section-label {
+  color: #a78bfa;
+  font-size: 12px;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.portfolio-section h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(38px, 5vw, 58px);
+  font-weight: 400;
+  margin-bottom: 40px;
+  letter-spacing: -2px;
+}
+
+.portfolio-section h2 span {
+  color: #a78bfa;
+}
+
+/* ABOUT */
+
+.about-card {
+  background: #151518;
+  border: 1px solid #29292e;
+  border-radius: 20px;
+  padding: 40px;
+  max-width: 850px;
+}
+
+.about-card p {
+  color: #aaa;
+  line-height: 1.9;
+  font-size: 17px;
+  margin-bottom: 15px;
+}
+
+.about-card p:last-child {
+  margin-bottom: 0;
+}
+
+/* SKILLS */
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 15px;
+}
+
+.skill-card {
+  background: #151518;
+  border: 1px solid #29292e;
+  border-radius: 16px;
+  padding: 25px 20px;
+  transition: 0.3s;
+}
+
+.skill-card:hover {
+  border-color: #a78bfa;
+  transform: translateY(-5px);
+}
+
+.skill-card span {
+  color: #a78bfa;
+  font-size: 12px;
+}
+
+.skill-card h3 {
+  margin-top: 18px;
+  font-size: 17px;
+  font-weight: 500;
+}
+
+/* EDUCATION */
+
+.timeline-card {
+  display: flex;
+  gap: 25px;
+  padding: 35px;
+  max-width: 700px;
+  background: #151518;
+  border: 1px solid #29292e;
+  border-radius: 18px;
+}
+
+.timeline-dot {
+  width: 13px;
+  height: 13px;
+  min-width: 13px;
+  margin-top: 5px;
+  border-radius: 50%;
+  background: #a78bfa;
+  box-shadow: 0 0 15px #a78bfa;
+}
+
+.timeline-date {
+  color: #a78bfa;
+  font-size: 13px;
+  margin-bottom: 15px;
+  letter-spacing: 2px;
+}
+
+.timeline-card h3 {
+  font-size: 23px;
+  margin-bottom: 10px;
+}
+
+.muted {
+  color: #999;
+}
+
+/* EXPERIENCE */
+
+.experience-card {
+  max-width: 850px;
+  background: #151518;
+  border: 1px solid #29292e;
+  border-radius: 20px;
+  padding: 40px;
+}
+
+.experience-tag {
+  color: #a78bfa;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.experience-card h3 {
+  font-size: 25px;
+  margin: 20px 0;
+}
+
+.experience-card p {
+  color: #999;
+  line-height: 1.8;
+  max-width: 650px;
+}
+
+/* PROJECTS */
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.project-card {
+  background: #151518;
+  border: 1px solid #29292e;
+  border-radius: 20px;
+  padding: 30px;
+  transition: 0.3s;
+  display: flex;
+  flex-direction: column;
+  min-height: 320px;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  border-color: #a78bfa;
+}
+
+.project-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  color: #a78bfa;
+  font-size: 13px;
+}
+
+.project-category {
+  color: #888;
+  font-size: 11px;
+  text-align: right;
+}
+
+.project-card h3 {
+  font-family: Georgia, serif;
+  font-size: 30px;
+  margin: 35px 0 15px;
+}
+
+.project-card > p {
+  color: #999;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.tech-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 22px;
+
+}
+
+.tech-stack span {
+  color: #c4b5fd;
+  background: #29213e;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+}
+
+.project-link {
+  display: flex;
+  justify-content: space-between;
+  color: white;
+  text-decoration: none;
+  border-top: 1px solid #303036;
+  padding-top: 18px;
+  margin-top: 22px;
+  padding-bottom: 0;
+  font-size: 14px;
+}
+
+.project-link span {
+  color: #a78bfa;
+  font-size: 20px;
+}
+
+
+.project-image {
+  width: 100%;
+  height: 190px;
+  margin-top: 25px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #22222b;
+}
+
+.project-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.project-card:hover .project-image img {
+  transform: scale(1.06);
+}
+
+
+/* RESUME */
+
+.resume-section {
+  text-align: center;
+  background: #151518;
+  border: 1px solid #29292e;
+  border-radius: 25px;
+  padding: 70px 25px;
+  margin-top: 80px;
+}
+
+.resume-section h2 {
+  margin-bottom: 20px;
+}
+
+.resume-description {
+  color: #999;
+  margin-bottom: 35px;
+  line-height: 1.8;
+}
+
+.portfolio-section.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* GAME SCREENSHOT SLIDER */
+
+.game-slider {
+  position: relative;
+  width: 100%;
+  height: 230px;
+  margin-top: 25px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #111;
+}
+
+.game-slider-track {
+  display: flex;
+  height: 100%;
+  transition: transform 0.6s ease;
+}
+
+.game-slide {
+  min-width: 100%;
+  height: 100%;
+}
+
+.game-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.game-slider-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 34px;
+  height: 34px;
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 50%;
+  background: rgba(0,0,0,0.55);
+  color: white;
+  cursor: pointer;
+}
+
+.game-slider-arrow.prev {
+  left: 10px;
+}
+
+.game-slider-arrow.next {
+  right: 10px;
+}
+
+.game-slider-counter {
+  position: absolute;
+  bottom: 10px;
+  right: 12px;
+  padding: 5px 10px;
+  border-radius: 20px;
+  background: rgba(0,0,0,0.65);
+  color: white;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 550px) {
+  .game-slider {
+    height: 200px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .portfolio-section {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+
+@media (max-width: 850px) {
+  .skills-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 550px) {
+  .portfolio-sections {
+    padding: 20px 16px 70px;
+  }
+
+  .portfolio-section {
+    padding: 70px 0 30px;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-card,
+  .experience-card {
+    padding: 25px;
+  }
+
+  .timeline-card {
+    padding: 25px;
+  }
+}

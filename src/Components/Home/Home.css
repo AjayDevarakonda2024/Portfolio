@@ -1,0 +1,240 @@
+
+.home {
+  min-height: calc(100vh - 84px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 70px 30px;
+}
+
+.hero-grid {
+  width: 100%;
+  max-width: 1220px;
+  display: grid;
+  grid-template-columns: 1.7fr 0.85fr;
+  gap: 18px;
+}
+
+.hero-card,
+.social-card {
+  background: #151518;
+  border: 1px solid #29292e;
+  border-radius: 25px;
+}
+
+.hero-card {
+  padding: 90px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background:
+    radial-gradient(circle at 100% 0%, #252535 0%, transparent 38%),
+    #151518;
+}
+
+.availability {
+  color: #a78bfa;
+  font-size: 12px;
+  letter-spacing: 3px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.status-dot {
+  width: 9px;
+  height: 9px;
+  background: #a78bfa;
+  border-radius: 50%;
+  box-shadow: 0 0 12px #a78bfa;
+}
+
+.hero-card h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(42px, 6vw, 78px);
+  font-weight: 400;
+  letter-spacing: -3px;
+  margin: 28px 0 15px;
+  color: #fff;
+}
+
+.hero-role {
+  font-size: 25px;
+  color: #aaa;
+}
+
+.hero-role span {
+  color: white;
+  font-weight: 700;
+}
+
+.hero-description {
+  color: #999;
+  line-height: 1.8;
+  max-width: 450px;
+  margin-top: 5px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.primary-btn,
+.secondary-btn {
+  padding: 17px 27px;
+  border-radius: 40px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.primary-btn {
+  color: white;
+  background: linear-gradient(120deg, #818cf8, #c084fc);
+}
+
+.primary-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px #a78bfa55;
+}
+
+.secondary-btn {
+  color: white;
+  border: 1px solid #333;
+}
+
+.secondary-btn:hover {
+  background: #25252b;
+}
+
+.side-column {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.profile-card {
+  min-height: 177px;
+  padding-top: 15px;
+  border-radius: 25px;
+  background: linear-gradient(120deg, #818cf8, #c084fc);
+  display: flex;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+.profile-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 30px;
+}
+
+.profile-card h2 {
+  font-family: Georgia, serif;
+  font-size: 65px;
+  font-weight: 400;
+  margin: 0;
+  color: white;
+}
+
+.profile-card p {
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: white;
+  font-weight: 700;
+}
+
+.social-card {
+  min-height: 265px;
+  padding: 35px;
+}
+
+.social-heading {
+  color: #999;
+  letter-spacing: 3px;
+  font-size: 12px;
+  margin-bottom: 22px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.social-icons a {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: white;
+  color: #111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 17px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  background: #a78bfa;
+  color: white;
+  transform: translateY(-5px);
+}
+
+
+.hero-role span:first-child {
+  color: #a78bfa;
+  font-weight: 700;
+}
+
+.typing-cursor {
+  color: #a78bfa;
+  animation: blink 0.8s infinite;
+  font-weight: 700;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+
+@media (max-width: 850px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-card {
+    padding: 55px 30px;
+  }
+
+  .side-column {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 550px) {
+  .home {
+    padding: 35px 16px;
+  }
+
+  .side-column {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-card h1 {
+    letter-spacing: -2px;
+  }
+
+  .hero-buttons {
+    flex-wrap: wrap;
+  }
+}
