@@ -35,7 +35,7 @@ const projects = [
     description:
       'A  messaging application .',
     tech: ['Socket.IO'],
-    link: '#https://github.com/AjayDevarakonda2024/snap_thoughts'
+    link: 'https://github.com/AjayDevarakonda2024/snap_thoughts'
   },
   {
     number: '03',
