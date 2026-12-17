@@ -29,13 +29,13 @@ const projects = [
   },
   {
     number: '02',
-    title: 'SnapThoughts ',
+    title: 'SaiMilk ',
     category: 'React Development',
-    image: '/projects/SnapThoughts.png',
+    image: '/projects/SaiMilk.png',
     description:
-      'A  messaging application .',
-    tech: ['Socket.IO'],
-    link: 'https://github.com/AjayDevarakonda2024/snap_thoughts'
+      'A Milk supplier application built with React.',
+    tech: ['React', 'Axios', 'CSS'],
+    link: 'https://sai-milk.vercel.app/#home'
   },
   {
     number: '03',
